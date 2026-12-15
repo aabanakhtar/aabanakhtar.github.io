@@ -10,34 +10,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap">
 <link rel="stylesheet" href="style.css">
-<script defer src="gallery.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a class="brand" href="./" aria-label="Aaban Akhtar home">AA</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/aabanakhtar">GitHub ↗</a></nav></header>
 <main id="main" class="wrap">
-<section class="intro"><h1>Aaban Akhtar</h1><p>I like figuring out how things work. Usually by building them myself.</p></section>
-<section id="work" aria-labelledby="work-title">
-<div class="gallery-head"><h2 id="work-title">Selected work</h2><p id="gallery-help" hidden>Drag to spin or use the arrows</p></div>
-<div class="gallery" aria-describedby="gallery-help">
-<ol class="ring">
-<li class="tile"><a href="#compiler"><div class="art compiler" aria-hidden="true"><span>Mini C / LLVM</span><pre>define i32 @main() {
-  ret i32 <b>42</b>
-}</pre></div><span class="tile-name">Mini C compiler</span></a></li>
-<li class="tile"><a href="#emulator"><div class="art emulator" aria-hidden="true"><span>MOS 6502 / Assembly</span><pre>A9 2A   LDA #$2A
-AA      TAX
-<b>A: 2A   X: 2A</b></pre></div><span class="tile-name">MOS 6502 emulator</span></a></li>
-<li class="tile"><a href="#robot"><img class="art" src="images/v6.webp" alt="Green and black Dunestrider robot at Worlds"><span class="tile-name">Dunestrider at Worlds</span></a></li>
-<li class="tile"><a href="#robot"><img class="art" src="images/v1.webp" alt="First Dunestrider prototype with plywood plates"><span class="tile-name">Dunestrider prototype</span></a></li>
-<li class="tile"><a href="#robot"><img class="art" src="images/v5.webp" alt="Dunestrider with its green side plates at States"><span class="tile-name">Dunestrider at States</span></a></li>
-</ol>
-</div>
-<div class="controls" hidden><button type="button" data-step="-1" aria-label="Previous project">←</button><output aria-live="polite">01 / 05</output><button type="button" data-step="1" aria-label="Next project">→</button></div>
+<section class="intro" aria-labelledby="name">
+  <ul class="skills" aria-label="Skills">
+    <li class="skill"><span class="symbol" aria-hidden="true">C</span><span class="skill-name">C</span></li>
+    <li class="skill"><span class="symbol" aria-hidden="true">C++</span><span class="skill-name">C++</span></li>
+    <li class="skill"><span class="symbol" aria-hidden="true">IR</span><span class="skill-name">LLVM</span></li>
+    <li class="skill"><span class="symbol chip" aria-hidden="true">01</span><span class="skill-name">Assembly</span></li>
+    <li class="skill"><span class="symbol" aria-hidden="true">J</span><span class="skill-name">Java</span></li>
+    <li class="skill"><span class="symbol" aria-hidden="true">⚙</span><span class="skill-name">Robotics</span></li>
+  </ul>
+  <div class="intro-copy"><h1 id="name">Aaban Akhtar</h1><p>I like figuring out how things work. Usually by building them myself.</p></div>
 </section>
-<section class="details" aria-label="Project details">
+<section id="work" class="details" aria-labelledby="work-title">
+<h2 id="work-title">Selected work</h2>
 <article id="compiler"><h2>Mini C compiler</h2><div><p>A C++ compiler for a subset of C. It tokenizes and parses source, checks types, and emits LLVM IR for constructs like functions, conditionals, and loops.</p><a href="https://github.com/aabanakhtar/mini-c-compiler">Source on GitHub ↗</a></div></article>
 <article id="emulator"><h2>MOS 6502 emulator</h2><div><p>A C++ emulator that implements the 6502 instruction set, runs compiled 6502 binaries, and shows the resulting register values.</p><a href="https://github.com/aabanakhtar/mos-6502-emulator">Source on GitHub ↗</a></div></article>
-<article id="robot"><h2>Dunestrider</h2><div><p>Team 23532’s DECODE launcher evolved through six versions, from plywood prototypes to the 22-pound carbon-fiber build we brought to Worlds.</p><a href="https://www.chiefdelphi.com/t/itkan-mycc-build-thread-ftc-open-alliance/507823">FTC build thread ↗</a></div></article>
+<article id="robot"><h2><a href="https://github.com/aabanakhtar/decode-23532">Dunestrider <span aria-hidden="true">↗</span></a></h2></article>
 </section>
 <section class="about" id="about"><h2>About</h2><p>I’m a student interested in systems programming and competitive robotics. Most of my projects start with a question. Building something is how I try to answer it.</p></section>
 </main>
