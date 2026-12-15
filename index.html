@@ -4,17 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Aaban Akhtar builds compilers, emulators, and competition robots.">
-<meta name="theme-color" content="#111110">
+<meta name="theme-color" content="#0e0e0c">
 <title>Aaban Akhtar — Software &amp; robotics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=ripple">
-<script defer src="ripple.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=skills">
+<script defer src="ripple.js?v=skills"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap"><a class="brand" href="./" aria-label="Aaban Akhtar home">AA</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/aabanakhtar">GitHub ↗</a></nav></header>
+<header class="wrap site-header">
+  <a class="brand" href="./" aria-label="Aaban Akhtar home">AA</a>
+  <nav aria-label="Main navigation">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a class="github-link" href="https://github.com/aabanakhtar"><img src="icons/github.svg" width="16" height="16" alt="">GitHub</a>
+  </nav>
+</header>
 <main id="main" class="wrap">
 <section class="intro" aria-labelledby="name">
   <svg class="ripple-defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -23,23 +30,111 @@
       <feDisplacementMap in="SourceGraphic" in2="water" scale="0" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </svg>
-  <ul class="skills" aria-label="Skills">
-    <li class="skill"><span class="symbol" aria-hidden="true">C</span><span class="skill-name">C</span></li>
-    <li class="skill"><span class="symbol" aria-hidden="true">C++</span><span class="skill-name">C++</span></li>
-    <li class="skill"><span class="symbol" aria-hidden="true">IR</span><span class="skill-name">LLVM</span></li>
-    <li class="skill"><span class="symbol chip" aria-hidden="true">01</span><span class="skill-name">Assembly</span></li>
-    <li class="skill"><span class="symbol" aria-hidden="true">J</span><span class="skill-name">Java</span></li>
-    <li class="skill"><span class="symbol" aria-hidden="true">⚙</span><span class="skill-name">Robotics</span></li>
+  <svg class="orbits" viewBox="0 0 1200 640" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <g transform="rotate(-7 600 320)">
+      <ellipse class="orbit-outer" cx="600" cy="320" rx="531" ry="262"/>
+      <ellipse class="orbit-inner" cx="600" cy="320" rx="385" ry="174"/>
+      <ellipse class="orbit-highlight" cx="600" cy="320" rx="531" ry="262" pathLength="100" stroke-dasharray="12 38 8 42" stroke-dashoffset="7"/>
+      <ellipse class="orbit-highlight" cx="600" cy="320" rx="385" ry="174" pathLength="100" stroke-dasharray="10 40 13 37" stroke-dashoffset="19"/>
+    </g>
+  </svg>
+  <div class="intro-copy">
+    <h1 id="name">Aaban Akhtar</h1>
+    <p>I like figuring out how things work.<br>Usually by building them myself.</p>
+    <a class="work-link" href="#work">
+      Selected work
+      <svg viewBox="0 0 18 18" width="18" height="18" fill="none" aria-hidden="true" focusable="false">
+        <path d="M9 3.75v10.5m-4-4 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+  <ul class="skills" role="list" aria-label="Skills">
+    <li class="skill skill-featured" style="--x:19.32%; --y:48.15%">
+      <span class="skill-tile"><img class="symbol" src="icons/c.svg" width="32" height="32" alt=""></span><span>C</span>
+    </li>
+    <li class="skill skill-featured" style="--x:41.65%; --y:23.45%">
+      <span class="skill-tile"><img class="symbol" src="icons/cplusplus.svg" width="32" height="32" alt=""></span><span>C++</span>
+    </li>
+    <li class="skill skill-featured" style="--x:56.53%; --y:22.04%">
+      <span class="skill-tile"><img class="symbol" src="icons/cmake.svg" width="32" height="32" alt=""></span><span>CMake</span>
+    </li>
+    <li class="skill skill-featured" style="--x:69.56%; --y:23.15%">
+      <span class="skill-tile"><img class="symbol" src="icons/llvm.svg" width="32" height="32" alt=""></span><span>LLVM</span>
+    </li>
+    <li class="skill" style="--x:80.83%; --y:51.37%">
+      <span class="skill-tile"><img class="symbol symbol-light" src="icons/rust.svg" width="32" height="32" alt=""></span><span>Rust</span>
+    </li>
+    <li class="skill" style="--x:43.47%; --y:77.96%">
+      <span class="skill-tile"><img class="symbol" src="icons/python.svg" width="32" height="32" alt=""></span><span>Python</span>
+    </li>
+    <li class="skill" style="--x:66.03%; --y:70.72%">
+      <span class="skill-tile"><img class="symbol" src="icons/java.svg" width="32" height="32" alt=""></span><span>Java</span>
+    </li>
+    <li class="skill" style="--x:24.93%; --y:71.48%">
+      <span class="skill-tile"><img class="symbol" src="icons/typescript.svg" width="32" height="32" alt=""></span><span>TypeScript</span>
+    </li>
+    <li class="skill" style="--x:88.68%; --y:23.66%">
+      <span class="skill-tile"><img class="symbol" src="icons/react.svg" width="32" height="32" alt=""></span><span>React</span>
+    </li>
+    <li class="skill" style="--x:93.92%; --y:44.92%">
+      <span class="skill-tile"><img class="symbol" src="icons/vite.svg" width="32" height="32" alt=""></span><span>Vite</span>
+    </li>
+    <li class="skill" style="--x:68.22%; --y:84.31%">
+      <span class="skill-tile"><img class="symbol" src="icons/html5.svg" width="32" height="32" alt=""></span><span>HTML</span>
+    </li>
+    <li class="skill" style="--x:45.76%; --y:91.71%">
+      <span class="skill-tile"><img class="symbol" src="icons/css3.svg" width="32" height="32" alt=""></span><span>CSS</span>
+    </li>
+    <li class="skill" style="--x:86.25%; --y:67.05%">
+      <span class="skill-tile"><img class="symbol" src="icons/fastapi.svg" width="32" height="32" alt=""></span><span>FastAPI</span>
+    </li>
+    <li class="skill" style="--x:71.69%; --y:10.42%">
+      <span class="skill-tile"><img class="symbol" src="icons/android.svg" width="32" height="32" alt=""></span><span>Android</span>
+    </li>
+    <li class="skill" style="--x:49.64%; --y:8.89%">
+      <span class="skill-tile skill-tile-light"><img class="symbol" src="icons/gradle.svg" width="32" height="32" alt=""></span><span>Gradle</span>
+    </li>
+    <li class="skill" style="--x:6%; --y:57.97%">
+      <span class="skill-tile"><img class="symbol" src="icons/git.svg" width="32" height="32" alt=""></span><span>Git</span>
+    </li>
+    <li class="skill" style="--x:10.61%; --y:75.18%">
+      <span class="skill-tile"><img class="symbol" src="icons/linux.svg" width="32" height="32" alt=""></span><span>Linux</span>
+    </li>
+    <li class="skill" style="--x:11.34%; --y:37.04%">
+      <span class="skill-tile"><img class="symbol" src="icons/nasm.svg" width="32" height="32" alt=""></span><span>NASM</span>
+    </li>
+    <li class="skill" style="--x:27.03%; --y:18.87%">
+      <span class="skill-tile skill-tile-light"><img class="symbol" src="icons/sdl.svg" width="32" height="32" alt=""></span><span>SDL</span>
+    </li>
+    <li class="skill" style="--x:25.06%; --y:88.24%">
+      <span class="skill-tile skill-tile-light"><img class="symbol" src="icons/catch2.svg" width="32" height="32" alt=""></span><span>Catch2</span>
+    </li>
   </ul>
-  <div class="intro-copy"><h1 id="name">Aaban Akhtar</h1><p>I like figuring out how things work. Usually by building them myself.</p></div>
 </section>
 <section id="work" class="details" aria-labelledby="work-title">
-<h2 id="work-title">Selected work</h2>
-<article id="compiler"><h2>Mini C compiler</h2><div><p>A C++ compiler for a subset of C. It tokenizes and parses source, checks types, and emits LLVM IR for constructs like functions, conditionals, and loops.</p><a href="https://github.com/aabanakhtar/mini-c-compiler">Source on GitHub ↗</a></div></article>
-<article id="emulator"><h2>MOS 6502 emulator</h2><div><p>A C++ emulator that implements the 6502 instruction set, runs compiled 6502 binaries, and shows the resulting register values.</p><a href="https://github.com/aabanakhtar/mos-6502-emulator">Source on GitHub ↗</a></div></article>
-<article id="robot"><h2><a href="https://github.com/aabanakhtar/decode-23532">Dunestrider <span aria-hidden="true">↗</span></a></h2></article>
+  <h2 id="work-title">Selected work</h2>
+  <article id="compiler">
+    <h3>Mini C compiler</h3>
+    <div>
+      <p>A C++ compiler for a subset of C. It tokenizes and parses source, checks types, and emits LLVM IR for constructs like functions, conditionals, and loops.</p>
+      <a href="https://github.com/aabanakhtar/mini-c-compiler" aria-label="Mini C compiler source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article id="emulator">
+    <h3>MOS 6502 emulator</h3>
+    <div>
+      <p>A C++ emulator that runs compiled 6502 binaries and displays CPU register values. It uses Catch2 to test instructions.</p>
+      <a href="https://github.com/aabanakhtar/mos-6502-emulator" aria-label="MOS 6502 emulator source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article id="robot">
+    <h3><a href="https://github.com/aabanakhtar/decode-23532" aria-label="Dunestrider on GitHub">Dunestrider <span aria-hidden="true">↗</span></a></h3>
+  </article>
 </section>
-<section class="about" id="about"><h2>About</h2><p>I’m a student interested in systems programming and competitive robotics. Most of my projects start with a question. Building something is how I try to answer it.</p></section>
+<section class="about" id="about">
+  <h2>About</h2>
+  <p>I’m a student interested in systems programming and competitive robotics. Most of my projects start with a question. Building something is how I try to answer it.</p>
+</section>
 </main>
 <footer class="wrap" id="contact"><span>Aaban Akhtar</span><a href="https://www.linkedin.com/in/aaban-akhtar">LinkedIn ↗</a></footer>
 </body>
