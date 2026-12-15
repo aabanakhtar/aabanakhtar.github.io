@@ -8,14 +8,21 @@
 <title>Aaban Akhtar — Software &amp; robotics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=ripple">
+<script defer src="ripple.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a class="brand" href="./" aria-label="Aaban Akhtar home">AA</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/aabanakhtar">GitHub ↗</a></nav></header>
 <main id="main" class="wrap">
 <section class="intro" aria-labelledby="name">
+  <svg class="ripple-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="skill-ripple" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".032 .048" numOctaves="2" seed="3" result="water"/>
+      <feDisplacementMap in="SourceGraphic" in2="water" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
   <ul class="skills" aria-label="Skills">
     <li class="skill"><span class="symbol" aria-hidden="true">C</span><span class="skill-name">C</span></li>
     <li class="skill"><span class="symbol" aria-hidden="true">C++</span><span class="skill-name">C++</span></li>

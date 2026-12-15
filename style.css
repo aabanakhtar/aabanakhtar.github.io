@@ -27,17 +27,17 @@ nav a:hover { color: var(--yellow); }
 .intro { position: relative; display: grid; place-items: center; min-height: clamp(440px, 53vw, 590px); text-align: center; padding: 8rem 0; }
 .intro-copy { position: relative; }
 h1, h2 { font-family: var(--display); line-height: 1.05; }
-h1 { margin: 0; font-size: clamp(2.45rem, 8.7vw, 7rem); letter-spacing: -.065em; font-weight: 800; color: var(--yellow); }
+h1 { margin: 0; font-size: clamp(2.45rem, 8.7vw, 7rem); letter-spacing: -.065em; font-weight: 400; color: var(--yellow); }
 .intro p { margin: .85rem auto 0; font-size: clamp(1rem, 2.3vw, 1.25rem); max-width: 42ch; }
 h2 { font-size: clamp(1.5rem, 3vw, 2.3rem); margin: 0; letter-spacing: -.04em; }
 .skills { position: absolute; inset: 0; list-style: none; margin: 0; padding: 0; }
 .skill { position: absolute; top: var(--y); left: var(--x); translate: -50% -50%; display: grid; justify-items: center; gap: .3rem; color: var(--muted); font-size: .73rem; }
-.skill:nth-child(1) { --x: 14%; --y: 25%; --tilt: -12deg; --delay: 0s; }
-.skill:nth-child(2) { --x: 49%; --y: 14%; --tilt: 7deg; --delay: -.7s; }
-.skill:nth-child(3) { --x: 82%; --y: 23%; --tilt: 11deg; --delay: -1.3s; }
-.skill:nth-child(4) { --x: 19%; --y: 76%; --tilt: -8deg; --delay: -.5s; }
-.skill:nth-child(5) { --x: 54%; --y: 88%; --tilt: 9deg; --delay: -1s; }
-.skill:nth-child(6) { --x: 85%; --y: 73%; --tilt: -9deg; --delay: -1.6s; }
+.skill:nth-child(1) { --x: 22%; --y: 29%; --tilt: -12deg; --delay: 0s; }
+.skill:nth-child(2) { --x: 43%; --y: 18%; --tilt: 7deg; --delay: -.7s; }
+.skill:nth-child(3) { --x: 73%; --y: 16%; --tilt: 11deg; --delay: -1.3s; }
+.skill:nth-child(4) { --x: 12%; --y: 69%; --tilt: -8deg; --delay: -.5s; }
+.skill:nth-child(5) { --x: 37%; --y: 83%; --tilt: 9deg; --delay: -1s; }
+.skill:nth-child(6) { --x: 78%; --y: 79%; --tilt: -9deg; --delay: -1.6s; }
 .symbol { display: grid; place-items: center; width: clamp(43px, 6vw, 70px); aspect-ratio: 1; border: 1px solid #78682d; border-radius: 22%; background: var(--panel); color: var(--yellow); font: 800 clamp(.9rem, 2.3vw, 1.65rem)/1 var(--display); transform: rotate(var(--tilt)); }
 .skill:nth-child(2) .symbol, .skill:nth-child(6) .symbol { background: var(--yellow); color: var(--bg); }
 .chip { border-style: dashed; font-family: ui-monospace, monospace; }
@@ -57,4 +57,9 @@ footer { border-top: 1px solid var(--rule); font-size: .87rem; }
 @media (max-width: 560px) {
   article, .about { grid-template-columns: 1fr; gap: .55rem; }
   .skill:nth-child(4), .skill:nth-child(6) { --y: 77%; }
+}
+
+.ripple-defs { position: absolute; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .symbol.is-rippling { filter: url(#skill-ripple); }
 }
