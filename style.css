@@ -13,7 +13,18 @@ body {
   min-height: 100svh;
   display: grid;
   place-items: center;
+  text-shadow: 0 1px 3px #0e0e0c, 0 0 8px #0e0e0c;
+  isolation: isolate;
   padding: 2rem 1.5rem calc(2rem + 8vh);
+}
+
+#water {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 h1 {
